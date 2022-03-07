@@ -1,5 +1,5 @@
 ## 1. 🏠 홈
-**[🏠 홈으로 바로가기](https://github.com/TeamCooks/TwoSpoon/wiki/%ED%99%88)**
+**[홈으로 바로가기](https://github.com/TeamCooks/TwoSpoon/wiki/%ED%99%88)**
 
 ## 2. 데일리 스크럼 회고록
 
@@ -8,4 +8,4 @@
 
 
 ## 4. 📝 기타 자료
-[📝 팀 컨벤션](https://github.com/TeamCooks/TwoSpoon/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
+[팀 컨벤션](https://github.com/TeamCooks/TwoSpoon/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
