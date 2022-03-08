@@ -3,7 +3,7 @@
 기존 프로젝트 HanSpoon 사이트의 개선하며 기능 추가하는 프로젝트에 대한 기록입니다.
 
 
-## ✏️ 소프트웨어 요구사항 명세
+## ✏️ Software Requirement Specification
 
 ➡️ 추가할 예정입니다.
 
