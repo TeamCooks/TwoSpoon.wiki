@@ -11,9 +11,10 @@
 
 <details>
 <summary>유즈케이스 사진보기</summary>
-<div markdown="1">
 
 <img width="714" alt="image" src="https://user-images.githubusercontent.com/53992007/157037941-7faa521f-2394-44d8-b729-68967ea19941.png">
+</details>
+
 
 ## ⚒ NPM 대신 Yarn을 사용해요!
 ```bash
