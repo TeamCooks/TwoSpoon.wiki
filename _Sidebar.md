@@ -1,5 +1,5 @@
 ## 1. 🏠 홈
-**[홈으로 바로가기](https://github.com/TeamCooks/TwoSpoon/wiki/%ED%99%88)**
+**[홈으로 바로가기](https://github.com/TeamCooks/TwoSpoon/wiki)**
 
 ## 2. 데일리 스크럼 회고록
 - [3월8일](https://github.com/TeamCooks/TwoSpoon/wiki/3%EC%9B%948%EC%9D%BC)
