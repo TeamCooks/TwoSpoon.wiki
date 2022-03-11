@@ -16,3 +16,4 @@
 - [팀 컨벤션](https://github.com/TeamCooks/TwoSpoon/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [기술 이슈](https://github.com/TeamCooks/TwoSpoon/wiki/%F0%9F%94%A8-%EA%B8%B0%EC%88%A0-%EC%9D%B4%EC%8A%88)
 - [코드리뷰 가이드](https://github.com/TeamCooks/TwoSpoon/wiki/%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [개인별 기록할 사항](https://github.com/TeamCooks/TwoSpoon/wiki/%EA%B0%9C%EC%9D%B8%EB%B3%84-%EA%B8%B0%EB%A1%9D%ED%95%A0-%EC%A0%95%EB%A6%AC-%ED%8E%98%EC%9D%B4%EC%A7%80)
