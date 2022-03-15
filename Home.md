@@ -9,7 +9,7 @@ https://humorous-cricket-194.notion.site/a32aac656c6948869ada1e930d3c8bce
 ## ✏️ Software Requirement Specification
 
 - JS로 작성된 코드를 TS로 마이그레이션한다.
-- 새로 개발되는 기능의 Component들은 Storybook을 사용하여 CBD 방법론으로 개발한다.
+- 새로 개발되는 기능의 Component들은 Storybook을 사용하여 CDD 방법론으로 개발한다.
 
 ### 크로스 브라우징
 
