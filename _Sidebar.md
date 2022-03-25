@@ -24,6 +24,7 @@
 - [3월 22일](https://github.com/TeamCooks/TwoSpoon/wiki/3%EC%9B%9422%EC%9D%BC)
 - [3월 23일](https://github.com/TeamCooks/TwoSpoon/wiki/3%EC%9B%9423%EC%9D%BC)
 - [3월 24일](https://github.com/TeamCooks/TwoSpoon/wiki/3%EC%9B%9424%EC%9D%BC)
+- [3월 25일](https://github.com/TeamCooks/TwoSpoon/wiki/3%EC%9B%9425%EC%9D%BC)
 
 ### 3/28 ~ 4/1
 
