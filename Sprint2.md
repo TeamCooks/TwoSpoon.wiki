@@ -8,7 +8,7 @@
 ### 📚 Learned  
 - RTK, RTK Query
 - Next.js와 Storybook 사용시 필요한 에드온, 툴
-- <img>태그와 Next/image의 차이점
+- `<img>`태그와 Next/image의 차이점
 - SSR측면에서 고려해야하는 부분
 
 
