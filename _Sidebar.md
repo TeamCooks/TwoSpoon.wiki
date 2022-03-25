@@ -30,6 +30,7 @@
 ## 3. 🏃🏻‍♀️ 스프린트 회고록
 
 - [Sprint1](https://github.com/TeamCooks/TwoSpoon/wiki/Sprint1)
+- [Sprint2](https://github.com/TeamCooks/TwoSpoon/wiki/Sprint2)
 
 
 ## 4. 📝 기타 자료
