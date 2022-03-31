@@ -31,6 +31,7 @@
 - [3월 28일](https://github.com/TeamCooks/TwoSpoon/wiki/3%EC%9B%9428%EC%9D%BC)
 - [3월 29일](https://github.com/TeamCooks/TwoSpoon/wiki/3%EC%9B%9429%EC%9D%BC)
 - [3월 30일](https://github.com/TeamCooks/TwoSpoon/wiki/3%EC%9B%9430%EC%9D%BC)
+- [3월 31일](https://github.com/TeamCooks/TwoSpoon/wiki/3%EC%9B%94-31%EC%9D%BC)
 
 ## 3. 🏃🏻‍♀️ 스프린트 회고록
 
