@@ -30,6 +30,14 @@ https://humorous-cricket-194.notion.site/a32aac656c6948869ada1e930d3c8bce
     
 - 두 버튼의 hover 영역이 크고, 각각 구분이 될 수 있어야 한다.
 
+|Before|After|
+|------|---|
+|![Mar-31-2022 23-20-53](https://user-images.githubusercontent.com/37561621/161080399-d66239d6-d690-43be-a457-f21b995543c4.gif)|![Mar-31-2022 23-21-52](https://user-images.githubusercontent.com/37561621/161080622-09d5454c-a8c6-42f8-8697-10540c9b2ce2.gif)|
+
+
+
+
+
 ### 의도치 않은 scroll 발생
 
 - 레시피 디테일에서 세부 사항 버튼 클릭 시 의도하지 않은 스크롤이 발생하지 않아야 한다.
